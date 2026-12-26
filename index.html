@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="GLMON57 — مجتمع يجمع اللعب، التحدي وصناعة اللحظات.">
+<title>GLMON57 — Play beyond limits</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap');
+:root{--bg:#080b12;--panel:#101722;--panel2:#131e2c;--line:#243447;--cyan:#00d9f5;--blue:#147bff;--white:#f4f8ff;--muted:#9baabd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"IBM Plex Sans Arabic",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,91%);margin:auto}
+header{height:82px;border-bottom:1px solid #ffffff12;background:#080b12eF;position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;letter-spacing:.8px}.brand img{width:47px;height:47px;object-fit:contain}
+.navlinks{display:flex;gap:30px;color:#b6c3d4;font-size:14px}.navlinks a:hover{color:var(--cyan)}
+.navbutton{border:1px solid #00d9f566;padding:10px 18px;border-radius:7px;color:var(--cyan);font-weight:700;font-size:13px;transition:.2s}.navbutton:hover{background:var(--cyan);color:#041018}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(120deg,#080b12 0%,#0b1421 55%,#0b1b2a 100%)}
+.hero:before{content:"";position:absolute;width:640px;height:640px;border:1px solid #00d9f51c;border-radius:50%;left:-210px;top:-40px;box-shadow:0 0 0 55px #00d9f508,0 0 0 110px #00d9f505}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.9%,#00d9f50a 50%,transparent 50.1%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px;position:relative;z-index:1;padding:70px 0}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:1px}.kicker:before{content:"";width:30px;height:2px;background:var(--cyan)}
+h1{font-size:clamp(44px,6vw,76px);line-height:1.13;margin:22px 0;font-weight:800;letter-spacing:-2px}h1 em{font-style:normal;color:var(--cyan)}
+.intro{max-width:570px;color:#aebdce;font-size:17px;line-height:2;margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:14px 23px;border-radius:7px;font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:12px;transition:.2s}.btn:hover{transform:translateY(-3px)}.solid{background:var(--cyan);color:#041018;box-shadow:0 8px 30px #00d9f52b}.outline{border:1px solid #60748c;color:#e8f1fc}
+.hero-art{height:440px;display:grid;place-items:center;position:relative}.logo-frame{width:min(390px,85%);aspect-ratio:1;position:relative;display:grid;place-items:center}.logo-frame:before{content:"";position:absolute;inset:8%;border:1px solid #00d9f54c;transform:rotate(45deg);border-radius:32px}.logo-frame:after{content:"";position:absolute;inset:0;background:radial-gradient(circle,#00c9ff22,transparent 67%);filter:blur(12px)}.logo-frame img{width:100%;height:100%;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 0 32px #007dff55)}
+.orbit-label{position:absolute;bottom:25px;left:2%;padding:12px 16px;border:1px solid #ffffff20;background:#111b28e8;color:#dcecff;font-size:12px;letter-spacing:1px;border-radius:5px}
+.hero-index{position:absolute;top:25px;right:0;color:#52667c;font-size:12px;writing-mode:vertical-rl;letter-spacing:3px}
+.strip{border-bottom:1px solid var(--line);background:#0c111a}.strip-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.strip-item{display:flex;align-items:center;gap:10px;color:#bdc9d8;font-size:13px}.strip-item b{color:var(--cyan);font-size:16px}
+section{scroll-margin-top:100px}.section{padding:100px 0}.section-top{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:35px}.section-tag{font-size:12px;color:var(--cyan);font-weight:700;letter-spacing:1px}.section h2{font-size:35px;margin:8px 0 0}.section-top p{max-width:420px;color:var(--muted);line-height:1.9;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:linear-gradient(145deg,#111a27,#0c121c);border:1px solid var(--line);padding:27px;min-height:205px;position:relative;overflow:hidden;transition:.25s}.card:hover{border-color:#00d9f577;transform:translateY(-5px)}.card-num{color:#496078;font-size:12px;letter-spacing:2px}.card-icon{font-size:25px;margin:22px 0 10px;color:var(--cyan)}.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);line-height:1.9;font-size:13px}.card:after{content:"";position:absolute;width:100px;height:100px;border:1px solid #00d9f51b;transform:rotate(45deg);left:-60px;bottom:-65px}
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:center}.about-logo{background:linear-gradient(145deg,#0d1928,#0b111a);border:1px solid var(--line);min-height:340px;display:grid;place-items:center;position:relative;overflow:hidden}.about-logo img{width:65%;max-width:280px;object-fit:contain;filter:drop-shadow(0 0 28px #007dff55)}.about-logo span{position:absolute;bottom:18px;right:20px;color:#62758b;font-size:11px;letter-spacing:2px}.about-copy h2{font-size:34px;margin:12px 0}.about-copy p{color:var(--muted);line-height:2;font-size:15px}.values{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}.value{padding:8px 13px;border:1px solid var(--line);border-radius:4px;color:#c6d6e8;font-size:12px}
+.join{padding:58px;background:linear-gradient(110deg,#0c2636,#0c1725 65%);border:1px solid #00d9f544;display:flex;justify-content:space-between;align-items:center;gap:25px;position:relative;overflow:hidden}.join:after{content:"57";position:absolute;left:18%;top:-75px;font-size:240px;font-weight:800;color:#ffffff05;pointer-events:none}.join h2{font-size:32px;margin:0 0 8px}.join p{color:#aebdce;margin:0;line-height:1.8}.join .btn{position:relative;z-index:1;white-space:nowrap}
+.socials{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.social{border:1px solid var(--line);background:#0d141f;padding:20px;display:flex;align-items:center;gap:14px;transition:.2s}.social:hover{border-color:var(--cyan);background:#101e2c}.social-icon{width:43px;height:43px;display:grid;place-items:center;background:#12283a;color:var(--cyan);font-size:20px;border-radius:6px}.social b{display:block}.social small{display:block;color:var(--muted);margin-top:3px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#73849a;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:#dbe8f7}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;text-align:center}.kicker{justify-content:center}.intro{margin-inline:auto}.ctas{justify-content:center}.hero-art{grid-row:1;height:300px}.logo-frame{width:260px}.hero-index{display:none}.section-top{display:block}.section-top p{margin-top:12px}.about{grid-template-columns:1fr}.about-logo{min-height:280px}.join{padding:35px;display:block}.join .btn{margin-top:22px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:570px){header{height:auto;padding:12px 0}.nav{flex-wrap:wrap}.brand img{width:40px;height:40px}.navlinks{order:3;width:100%;justify-content:center;gap:19px;font-size:12px}.navbutton{font-size:11px;padding:9px 12px}.hero{min-height:auto}.hero-grid{padding:45px 0 65px}h1{font-size:46px}.intro{font-size:14px}.hero-art{height:235px}.logo-frame{width:205px}.orbit-label{bottom:0;font-size:10px}.strip-inner{padding:18px 0;justify-content:center}.strip-item{font-size:11px}.section{padding:68px 0}.section h2,.about-copy h2{font-size:28px}.cards{grid-template-columns:1fr}.card{min-height:175px}.join{padding:28px 22px}.join h2{font-size:26px}.socials{grid-template-columns:1fr}.foot{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<header><nav class="nav wrap">
+<a class="brand" href="#home"><img src="assets/glmon57-logo.webp" alt="شعار GLMON57"><span>GLMON57</span></a>
+<div class="navlinks"><a href="#home">الرئيسية</a><a href="#features">تجربتنا</a><a href="#about">من نحن</a><a href="#community">المجتمع</a></div>
+<a class="navbutton" href="https://discord.gg/NNPRhgywMk" target="_blank" rel="noopener">انضم للمجتمع ↗</a>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-grid wrap">
+<div><div class="kicker">THE OFFICIAL COMMUNITY</div>
+<h1>اللعب يجمعنا،<br><em>والمتعة تبدأ هنا.</em></h1>
+<p class="intro">مرحباً بك في GLMON57 — مجتمع للأصدقاء واللاعبين وصنّاع اللحظات. مكان واحد يجمع الحماس، التحديات، والمحتوى اللي تحبونه.</p>
+<div class="ctas"><a class="btn solid" href="https://discord.gg/NNPRhgywMk" target="_blank" rel="noopener">ادخل مجتمعنا <span>↗</span></a><a class="btn outline" href="#features">اكتشف المزيد <span>↓</span></a></div>
+</div>
+<div class="hero-art"><span class="hero-index">G57 / COMMUNITY / EST.</span><div class="logo-frame"><img src="assets/glmon57-logo.webp" alt="شعار GLMON57"></div><div class="orbit-label">GLMON57 — BE PART OF IT</div></div>
+</div></section>
+<div class="strip"><div class="strip-inner wrap"><div class="strip-item"><b>01</b> مجتمع وترابط</div><div class="strip-item"><b>02</b> ألعاب وتحديات</div><div class="strip-item"><b>03</b> محتوى وفعاليات</div><div class="strip-item"><b>G57</b> نلعبها بروح واحدة</div></div></div>
+<section class="section wrap" id="features"><div class="section-top"><div><div class="section-tag">WHAT WE OFFER / 01</div><h2>أكثر من مجرد سيرفر</h2></div><p>صممنا مجتمعنا ليكون مساحة تجمع بين اللعب والتواصل وصناعة ذكريات تستحق المشاركة.</p></div>
+<div class="cards">
+<article class="card"><div class="card-num">01 / PLAY</div><div class="card-icon">🎮</div><h3>جلسات اللعب</h3><p>اجتمع مع الأصدقاء واكتشف ألعاباً وتجارب جديدة.</p></article>
+<article class="card"><div class="card-num">02 / COMPETE</div><div class="card-icon">⚡</div><h3>التحديات</h3><p>شارك في التحديات والمنافسات وعيش أجواء الحماس.</p></article>
+<article class="card"><div class="card-num">03 / CONNECT</div><div class="card-icon">✦</div><h3>مجتمع واحد</h3><p>تواصل، شارك اهتماماتك، وتعرّف على أشخاص جدد.</p></article>
+</div></section>
+<section class="section wrap" id="about"><div class="about">
+<div class="about-logo"><img src="assets/glmon57-logo.webp" alt="شعار GLMON57"><span>OUR IDENTITY / G57</span></div>
+<div class="about-copy"><div class="section-tag">WHO WE ARE / 02</div><h2>هويتنا تبدأ منكم</h2><p>GLMON57 مجتمع قائم على المشاركة والاحترام وروح الفريق. نؤمن أن أفضل اللحظات تصير أجمل لما نعيشها مع بعض، ونسعى دائماً لصناعة بيئة ممتعة ومرحّبة بالجميع.</p><div class="values"><span class="value">الاحترام أولاً</span><span class="value">روح الفريق</span><span class="value">اللعب النظيف</span><span class="value">صناعة اللحظات</span></div></div>
+</div></section>
+<section class="section wrap" id="community"><div class="join"><div><div class="section-tag">YOUR NEXT STEP / 03</div><h2>مكانك بيننا ينتظرك.</h2><p>انضم إلى ديسكورد GLMON57 وكن جزءاً من مجتمعنا.</p></div><a class="btn solid" href="https://discord.gg/NNPRhgywMk" target="_blank" rel="noopener">انضم إلى Discord ↗</a></div></section>
+<section class="section wrap" id="social"><div class="section-top"><div><div class="section-tag">FOLLOW THE JOURNEY / 04</div><h2>تابعنا على منصاتنا</h2></div><p>خلك قريب من المقاطع والتحديثات وكل جديد من GLMON57.</p></div>
+<div class="socials">
+<a class="social" href="https://discord.gg/NNPRhgywMk" target="_blank" rel="noopener"><span class="social-icon">◉</span><span><b>Discord</b><small>مجتمعنا الرسمي</small></span></a>
+<a class="social" href="https://www.youtube.com/@glmon_57" target="_blank" rel="noopener"><span class="social-icon">▶</span><span><b>YouTube</b><small>الفيديوهات والمقاطع</small></span></a>
+<a class="social" href="https://www.tiktok.com/@glmon57_" target="_blank" rel="noopener"><span class="social-icon">♪</span><span><b>TikTok</b><small>المقاطع القصيرة</small></span></a>
+</div></section>
+</main>
+<footer><div class="foot wrap"><span>© <span id="year"></span> <strong>GLMON57</strong> — جميع الحقوق محفوظة</span><span>PLAY TOGETHER. STAY TOGETHER.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
