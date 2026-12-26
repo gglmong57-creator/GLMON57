@@ -35,12 +35,29 @@ section{scroll-margin-top:100px}.section{padding:100px 0}.section-top{display:fl
 footer{border-top:1px solid var(--line);padding:28px 0;color:#73849a;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:#dbe8f7}
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;text-align:center}.kicker{justify-content:center}.intro{margin-inline:auto}.ctas{justify-content:center}.hero-art{grid-row:1;height:300px}.logo-frame{width:260px}.hero-index{display:none}.section-top{display:block}.section-top p{margin-top:12px}.about{grid-template-columns:1fr}.about-logo{min-height:280px}.join{padding:35px;display:block}.join .btn{margin-top:22px}.cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:570px){header{height:auto;padding:12px 0}.nav{flex-wrap:wrap}.brand img{width:40px;height:40px}.navlinks{order:3;width:100%;justify-content:center;gap:19px;font-size:12px}.navbutton{font-size:11px;padding:9px 12px}.hero{min-height:auto}.hero-grid{padding:45px 0 65px}h1{font-size:46px}.intro{font-size:14px}.hero-art{height:235px}.logo-frame{width:205px}.orbit-label{bottom:0;font-size:10px}.strip-inner{padding:18px 0;justify-content:center}.strip-item{font-size:11px}.section{padding:68px 0}.section h2,.about-copy h2{font-size:28px}.cards{grid-template-columns:1fr}.card{min-height:175px}.join{padding:28px 22px}.join h2{font-size:26px}.socials{grid-template-columns:1fr}.foot{justify-content:center;text-align:center}}
+
+/* Applications and official contact */
+.apply-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.apply-card{background:linear-gradient(145deg,#111a27,#0c121c);border:1px solid var(--line);padding:28px;position:relative}
+.apply-card h3{font-size:21px;margin:12px 0 8px}.apply-card p{color:var(--muted);font-size:14px;line-height:1.9;margin:0 0 18px}
+.apply-symbol{width:48px;height:48px;border:1px solid #00d9f544;background:#102536;display:grid;place-items:center;border-radius:8px;font-size:23px}
+.form-panel{margin-top:22px;padding:26px;background:#0d141f;border:1px solid var(--line)}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}
+.field label{font-size:13px;color:#dce8f6}.field input,.field select,.field textarea{width:100%;background:#080e17;border:1px solid #2a3c50;color:var(--white);border-radius:5px;padding:12px;font:inherit;outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--cyan)}
+.field textarea{min-height:115px;resize:vertical}.form-note{font-size:12px;color:var(--muted);line-height:1.8;margin:12px 0 18px}
+.form-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.contact-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px}
+.email-box{padding:28px;background:linear-gradient(145deg,#0c2636,#0c1725);border:1px solid #00d9f544;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.email-address{font-size:clamp(17px,2.4vw,23px);font-weight:800;color:var(--cyan);overflow-wrap:anywhere}
+@media(max-width:700px){.apply-grid,.contact-layout,.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-panel{padding:19px}}
+
 </style>
 </head>
 <body>
 <header><nav class="nav wrap">
 <a class="brand" href="#home"><img src="assets/glmon57-logo.webp" alt="شعار GLMON57"><span>GLMON57</span></a>
-<div class="navlinks"><a href="#home">الرئيسية</a><a href="#features">تجربتنا</a><a href="#about">من نحن</a><a href="#community">المجتمع</a></div>
+<div class="navlinks"><a href="#home">الرئيسية</a><a href="#features">تجربتنا</a><a href="#about">من نحن</a><a href="#community">المجتمع</a><a href="#apply">التقديم</a><a href="#contact">التواصل</a></div>
 <a class="navbutton" href="https://discord.gg/NNPRhgywMk" target="_blank" rel="noopener">انضم للمجتمع ↗</a>
 </nav></header>
 <main>
@@ -64,6 +81,95 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#73849a;font-size:1
 <div class="about-copy"><div class="section-tag">WHO WE ARE / 02</div><h2>هويتنا تبدأ منكم</h2><p>GLMON57 مجتمع قائم على المشاركة والاحترام وروح الفريق. نؤمن أن أفضل اللحظات تصير أجمل لما نعيشها مع بعض، ونسعى دائماً لصناعة بيئة ممتعة ومرحّبة بالجميع.</p><div class="values"><span class="value">الاحترام أولاً</span><span class="value">روح الفريق</span><span class="value">اللعب النظيف</span><span class="value">صناعة اللحظات</span></div></div>
 </div></section>
 <section class="section wrap" id="community"><div class="join"><div><div class="section-tag">YOUR NEXT STEP / 03</div><h2>مكانك بيننا ينتظرك.</h2><p>انضم إلى ديسكورد GLMON57 وكن جزءاً من مجتمعنا.</p></div><a class="btn solid" href="https://discord.gg/NNPRhgywMk" target="_blank" rel="noopener">انضم إلى Discord ↗</a></div></section>
+
+<section class="section wrap" id="apply">
+  <div class="section-top">
+    <div><div class="section-tag">JOIN THE TEAM / 05</div><h2>انضم إلى فريق GLMON57</h2></div>
+    <p>هل تملك الشغف والقدرة على المساعدة؟ اختر القسم المناسب وأرسل طلب التقديم.</p>
+  </div>
+  <div class="apply-grid">
+    <article class="apply-card">
+      <div class="apply-symbol">🛡️</div>
+      <h3>إداري ديسكورد</h3>
+      <p>للمهتمين بتنظيم مجتمع Discord، ومساعدة الأعضاء، والمحافظة على بيئة إيجابية.</p>
+      <a class="btn outline" href="#discord-application">قدّم الآن ↗</a>
+    </article>
+    <article class="apply-card">
+      <div class="apply-symbol">▶</div>
+      <h3>إداري يوتيوب</h3>
+      <p>للمهتمين بمساندة فريق القناة ومتابعة التعليقات والمحتوى وتنظيم المجتمع.</p>
+      <a class="btn outline" href="#youtube-application">قدّم الآن ↗</a>
+    </article>
+  </div>
+
+  <div class="form-panel" id="discord-application">
+    <div class="section-tag">DISCORD STAFF APPLICATION</div>
+    <h3>🛡️ تقديم إداري ديسكورد</h3>
+    <form class="application-form" data-role="إداري ديسكورد">
+      <div class="form-grid">
+        <div class="field"><label>الاسم</label><input name="name" required maxlength="60" placeholder="اكتب اسمك"></div>
+        <div class="field"><label>العمر</label><input name="age" type="number" min="13" max="99" required placeholder="عمرك"></div>
+        <div class="field"><label>معرّف ديسكورد</label><input name="discord" required maxlength="80" placeholder="username أو @username"></div>
+        <div class="field"><label>الخبرة الإدارية</label><select name="experience" required><option value="">اختر إجابة</option><option>لدي خبرة سابقة</option><option>ليس لدي خبرة، ومستعد للتعلم</option></select></div>
+        <div class="field full"><label>لماذا ترغب بالانضمام؟</label><textarea name="reason" required maxlength="1500" placeholder="عرّفنا بنفسك واذكر سبب رغبتك بالتقديم"></textarea></div>
+        <div class="field full"><label>أوقات تفرغك</label><input name="availability" required maxlength="150" placeholder="مثال: يومياً من 5 إلى 9 مساءً"></div>
+      </div>
+      <p class="form-note">سيُحفظ طلبك في سجل GLMON57، ويمكن للإدارة مراجعته. لا ترسل كلمات مرور أو معلومات حساسة.</p>
+      <div class="form-actions"><button class="btn solid" type="submit">إرسال طلب التقديم ↗</button></div>
+    </form>
+  </div>
+
+  <div class="form-panel" id="youtube-application">
+    <div class="section-tag">YOUTUBE STAFF APPLICATION</div>
+    <h3>▶ تقديم إداري يوتيوب</h3>
+    <form class="application-form" data-role="إداري يوتيوب">
+      <div class="form-grid">
+        <div class="field"><label>الاسم</label><input name="name" required maxlength="60" placeholder="اكتب اسمك"></div>
+        <div class="field"><label>العمر</label><input name="age" type="number" min="13" max="99" required placeholder="عمرك"></div>
+        <div class="field"><label>رابط قناتك أو حسابك</label><input name="account" type="url" placeholder="https://..." required></div>
+        <div class="field"><label>الخبرة</label><select name="experience" required><option value="">اختر إجابة</option><option>إدارة قنوات أو مجتمعات</option><option>مراقبة التعليقات والمحتوى</option><option>ليس لدي خبرة سابقة</option></select></div>
+        <div class="field full"><label>لماذا ترغب بالانضمام؟</label><textarea name="reason" required maxlength="1500" placeholder="اكتب نبذة عنك وما الذي يمكنك تقديمه للفريق"></textarea></div>
+        <div class="field full"><label>أوقات تفرغك</label><input name="availability" required maxlength="150" placeholder="متى تستطيع المساعدة؟"></div>
+      </div>
+      <p class="form-note">سيُحفظ طلبك في سجل GLMON57، ويمكن للإدارة مراجعته. لا ترسل كلمات مرور أو معلومات حساسة.</p>
+      <div class="form-actions"><button class="btn solid" type="submit">إرسال طلب التقديم ↗</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="section wrap" id="contact">
+  <div class="section-top">
+    <div><div class="section-tag">BUSINESS & OFFICIAL CONTACT / 06</div><h2>للتعاون والتواصل الرسمي</h2></div>
+    <p>للشركات والجهات الرسمية وصنّاع المحتوى والشخصيات العامة. يسعدنا استقبال مقترحاتكم.</p>
+  </div>
+  <div class="contact-layout">
+    <div class="email-box">
+      <div class="section-tag">OFFICIAL EMAIL</div>
+      <h3>تواصل معنا عبر البريد</h3>
+      <div class="email-address">gglmon57@gmail.com</div>
+      <p style="color:var(--muted);line-height:1.9;margin:0">للتعاونات والإعلانات والشراكات والاستفسارات الرسمية.</p>
+      <div class="form-actions">
+        <a class="btn solid" href="mailto:gglmon57@gmail.com">راسلنا الآن ↗</a>
+        <button class="btn outline" type="button" id="copy-email">نسخ البريد</button>
+      </div>
+    </div>
+    <div class="form-panel" style="margin-top:0">
+      <div class="section-tag">SEND YOUR REQUEST / 07</div>
+      <h3>اكتب لنا وش تحتاج</h3>
+      <form id="contact-form">
+        <div class="form-grid">
+          <div class="field"><label>الاسم أو الجهة</label><input name="sender" required maxlength="100" placeholder="اسمك أو اسم الجهة"></div>
+          <div class="field"><label>البريد الإلكتروني للرد</label><input name="reply" type="email" required placeholder="name@example.com"></div>
+          <div class="field full"><label>نوع التواصل</label><select name="type" required><option value="">اختر نوع الطلب</option><option>🤝 تعاون</option><option>📢 إعلان</option><option>🏢 شراكة رسمية</option><option>⭐ تواصل جهة أو شخصية عامة</option><option>✉️ استفسار آخر</option></select></div>
+          <div class="field full"><label>تفاصيل طلبك</label><textarea name="message" required maxlength="3000" placeholder="اشرح لنا فكرتك أو طلبك بالتفصيل..."></textarea></div>
+        </div>
+        <p class="form-note">سيُحفظ طلبك في سجل التواصل الخاص بإدارة GLMON57.</p>
+        <div class="form-actions"><button class="btn solid" type="submit">إرسال طلب التواصل ↗</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
 <section class="section wrap" id="social"><div class="section-top"><div><div class="section-tag">FOLLOW THE JOURNEY / 04</div><h2>تابعنا على منصاتنا</h2></div><p>خلك قريب من المقاطع والتحديثات وكل جديد من GLMON57.</p></div>
 <div class="socials">
 <a class="social" href="https://discord.gg/NNPRhgywMk" target="_blank" rel="noopener"><span class="social-icon">◉</span><span><b>Discord</b><small>مجتمعنا الرسمي</small></span></a>
@@ -72,5 +178,66 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#73849a;font-size:1
 </div></section>
 </main>
 <footer><div class="foot wrap"><span>© <span id="year"></span> <strong>GLMON57</strong> — جميع الحقوق محفوظة</span><span>PLAY TOGETHER. STAY TOGETHER.</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const cfg = window.G57_CONFIG || {};
+const db = (window.supabase && cfg.url && cfg.anonKey && !cfg.url.includes('YOUR_') && !cfg.anonKey.includes('YOUR_'))
+  ? window.supabase.createClient(cfg.url, cfg.anonKey) : null;
+
+async function saveRequest(payload, form) {
+  const button = form.querySelector('button[type="submit"]');
+  const original = button.textContent;
+  button.disabled = true;
+  button.textContent = 'جارٍ إرسال الطلب...';
+  try {
+    if (!db) throw new Error('لم يتم إعداد قاعدة البيانات بعد. يرجى المحاولة لاحقاً.');
+    const { error } = await db.from('requests').insert(payload);
+    if (error) throw error;
+    form.reset();
+    alert('تم استلام طلبك بنجاح! شكراً لتواصلك مع GLMON57.');
+  } catch (err) {
+    console.error(err);
+    alert('تعذر إرسال الطلب حالياً. تأكد من إعداد النظام أو حاول لاحقاً.');
+  } finally {
+    button.disabled = false;
+    button.textContent = original;
+  }
+}
+document.querySelectorAll('.application-form').forEach(form => {
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const d = Object.fromEntries(new FormData(form).entries());
+    await saveRequest({
+      category: 'application',
+      department: form.dataset.role,
+      name: d.name,
+      email: null,
+      details: d
+    }, form);
+  });
+});
+document.getElementById('contact-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  if (!form.reportValidity()) return;
+  const d = Object.fromEntries(new FormData(form).entries());
+  await saveRequest({
+    category: 'contact',
+    department: d.type,
+    name: d.sender,
+    email: d.reply,
+    details: d
+  }, form);
+});
+document.getElementById('copy-email').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText('gglmon57@gmail.com');
+    document.getElementById('copy-email').textContent = 'تم النسخ ✓';
+  } catch (_) { window.location.href = 'mailto:gglmon57@gmail.com'; }
+});
+</script>
 </body></html>
